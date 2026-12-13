@@ -1,0 +1,160 @@
+/* =================================
+   SISTEM INFORMASI LAYANAN BK
+   Modern School Management Theme
+================================= */
+
+:root {
+    --navy: #17365D;
+    --blue: #2563EB;
+    --red: #DC3545;
+    --green: #16A085;
+
+    --background: #F1F5F9;
+    --white: #FFFFFF;
+    --gray: #64748B;
+    --border: #E2E8F0;
+    --dark: #1E293B;
+
+    --radius: 12px;
+    --shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: var(--white);
+    padding: 18px 25px;
+    box-shadow: var(--shadow);
+    border-bottom: 3px solid var(--blue);
+}
+
+/* JUDUL */
+h1, h2, h3 {
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+/* LINK */
+a {
+    color: var(--blue);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--red);
+}
+
+/* BUTTON */
+button, .btn {
+    background: var(--blue);
+    color: var(--white);
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+button:hover, .btn:hover {
+    background: var(--navy);
+    color: var(--white);
+}
+
+/* FORM */
+input, select, textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+}
+
+/* CARD */
+.card {
+    background: var(--white);
+    padding: 22px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+th {
+    background: var(--navy);
+    color: var(--white);
+    padding: 13px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+tr:hover {
+    background: #F8FAFC;
+}
+
+/* STATUS */
+.status-success {
+    color: var(--green);
+}
+
+.status-danger {
+    color: var(--red);
+}
+
+.status-warning {
+    color: #D97706;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    button, .btn {
+        max-width: 100%;
+    }
+}
